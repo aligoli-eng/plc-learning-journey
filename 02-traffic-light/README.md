@@ -4,7 +4,7 @@ A single-direction traffic light in Ladder Diagram. When running, it cycles gree
 
 - **Platform:** CODESYS V3.5.22.60, CODESYS Control Win V3, Simulation Mode
 - **Language:** Ladder Diagram (LD)
-- **Author:** me. The design is mine, developed with review feedback from Claude (Anthropic's AI assistant), which suggested the `Start_Armed` approach for start-up protection. Documentation drafted with Claude's help and edited by me.
+- **Author:** me. The design is mine, developed with review feedback from Claude (Anthropic's AI assistant),and edited by me.
 - **Status:** logic complete and tested in simulation. Actual results: see the test table.
 
 ## Documents
